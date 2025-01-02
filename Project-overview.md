@@ -1,5 +1,3 @@
-# Project Overview
-
 This project leverages modern technologies to build a scalable, high-performance application. Below is a summary of the key technologies and their roles in the project.
 
 ## Technology Stack
